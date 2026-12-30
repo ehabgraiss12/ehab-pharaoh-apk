@@ -1,0 +1,2 @@
+rootProject.name = "EhabPharaohRadio"
+include ':app'
